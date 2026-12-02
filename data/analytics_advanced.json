@@ -5,7 +5,7 @@
       "top5": [
         [
           "Flamengo",
-          2.06
+          2.05
         ],
         [
           "Palmeiras",
@@ -13,15 +13,15 @@
         ],
         [
           "Cruzeiro",
-          1.64
+          1.62
         ],
         [
           "Fluminense",
-          1.58
+          1.54
         ],
         [
           "Atletico-PR",
-          1.56
+          1.51
         ]
       ],
       "bottom5": [
@@ -30,19 +30,19 @@
           1.0
         ],
         [
-          "Mirassol",
-          1.08
-        ],
-        [
           "Gremio",
           1.11
         ],
         [
-          "Internacional",
+          "Mirassol",
+          1.13
+        ],
+        [
+          "Remo",
           1.14
         ],
         [
-          "Corinthians",
+          "Internacional",
           1.14
         ]
       ]
@@ -55,19 +55,19 @@
         ],
         [
           "Flamengo",
-          0.86
-        ],
-        [
-          "Bragantino",
-          1.14
+          0.89
         ],
         [
           "Sao Paulo",
           1.14
         ],
         [
-          "Atletico-MG",
+          "Bragantino",
           1.14
+        ],
+        [
+          "Fluminense",
+          1.16
         ]
       ],
       "bottom5": [
@@ -81,15 +81,15 @@
         ],
         [
           "Botafogo",
-          1.61
+          1.62
         ],
         [
           "Vitoria",
-          1.5
+          1.54
         ],
         [
           "Coritiba",
-          1.44
+          1.46
         ]
       ]
     },
@@ -101,19 +101,19 @@
         ],
         [
           "Flamengo",
-          39.0
+          38.0
         ],
         [
           "Corinthians",
-          36.0
+          35.0
         ],
         [
           "Vitoria",
-          31.0
+          30.0
         ],
         [
-          "Bahia",
-          28.0
+          "Gremio",
+          27.0
         ]
       ],
       "bottom5": [
@@ -123,11 +123,7 @@
         ],
         [
           "Mirassol",
-          11.0
-        ],
-        [
-          "Vasco",
-          14.0
+          13.0
         ],
         [
           "Remo",
@@ -135,7 +131,11 @@
         ],
         [
           "Botafogo",
-          17.0
+          16.0
+        ],
+        [
+          "Vasco",
+          16.0
         ]
       ]
     }
@@ -147,23 +147,23 @@
       "forecast": {
         "top_10": [
           "3-0 (9.6%)",
-          "2-0 (8.8%)",
+          "2-0 (8.9%)",
           "3-1 (8.0%)",
           "4-0 (7.8%)",
           "2-1 (7.4%)",
-          "4-1 (6.6%)",
+          "4-1 (6.5%)",
           "1-0 (5.4%)",
           "5-0 (5.1%)",
-          "1-1 (4.5%)",
+          "1-1 (4.6%)",
           "5-1 (4.3%)"
         ],
-        "combined_top10": 67.5,
-        "over_2_5": 75.8,
-        "under_2_5": 24.2,
+        "combined_top10": 67.6,
+        "over_2_5": 75.6,
+        "under_2_5": 24.4,
         "over_1_5": 89.7,
-        "btts": 53.5,
+        "btts": 53.4,
         "xg": [
-          3.26,
+          3.25,
           0.84
         ]
       },
@@ -172,7 +172,7 @@
         "away_matchup": "Visitante: Desfavoravel",
         "home_advantage": "ALTA",
         "home_multiplier": 0.46,
-        "away_multiplier": 0.48
+        "away_multiplier": 0.47
       },
       "value_betting": null
     },
@@ -181,25 +181,25 @@
       "away": "Vitoria",
       "forecast": {
         "top_10": [
-          "2-0 (11.5%)",
+          "2-0 (11.6%)",
           "1-0 (10.1%)",
           "2-1 (9.6%)",
-          "3-0 (8.7%)",
-          "1-1 (8.5%)",
+          "3-0 (8.9%)",
+          "1-1 (8.4%)",
           "3-1 (7.3%)",
-          "4-0 (5.0%)",
-          "0-0 (4.5%)",
+          "4-0 (5.1%)",
+          "0-0 (4.4%)",
           "4-1 (4.2%)",
           "2-2 (4.0%)"
         ],
-        "combined_top10": 73.4,
-        "over_2_5": 59.6,
-        "under_2_5": 40.4,
+        "combined_top10": 73.6,
+        "over_2_5": 59.7,
+        "under_2_5": 40.3,
         "over_1_5": 81.2,
-        "btts": 50.4,
+        "btts": 50.1,
         "xg": [
-          2.28,
-          0.84
+          2.3,
+          0.83
         ]
       },
       "matchup": {
@@ -207,7 +207,7 @@
         "away_matchup": "Visitante: Equilibrado",
         "home_advantage": "MEDIA",
         "home_multiplier": 0.43,
-        "away_multiplier": 0.41
+        "away_multiplier": 0.43
       },
       "value_betting": null
     },
@@ -218,31 +218,31 @@
         "top_10": [
           "2-1 (9.5%)",
           "1-1 (8.9%)",
-          "2-0 (7.1%)",
+          "2-0 (7.2%)",
+          "3-1 (6.8%)",
           "1-0 (6.7%)",
-          "3-1 (6.7%)",
           "2-2 (6.3%)",
           "1-2 (5.9%)",
           "3-0 (5.1%)",
           "3-2 (4.5%)",
-          "0-1 (4.2%)"
+          "0-1 (4.1%)"
         ],
-        "combined_top10": 64.9,
-        "over_2_5": 67.1,
-        "under_2_5": 32.9,
-        "over_1_5": 85.9,
-        "btts": 64.8,
+        "combined_top10": 65.0,
+        "over_2_5": 67.4,
+        "under_2_5": 32.6,
+        "over_1_5": 86.2,
+        "btts": 65.1,
         "xg": [
-          2.13,
-          1.33
+          2.14,
+          1.32
         ]
       },
       "matchup": {
         "home_matchup": "Matchup equilibrado",
         "away_matchup": "Visitante: Equilibrado",
         "home_advantage": "MEDIA",
-        "home_multiplier": 0.44,
-        "away_multiplier": 0.46
+        "home_multiplier": 0.45,
+        "away_multiplier": 0.45
       },
       "value_betting": null
     },
@@ -252,23 +252,23 @@
       "forecast": {
         "top_10": [
           "1-0 (12.9%)",
-          "2-0 (12.0%)",
+          "2-0 (11.9%)",
           "1-1 (10.5%)",
           "2-1 (9.7%)",
-          "3-0 (7.4%)",
-          "0-0 (6.9%)",
+          "3-0 (7.3%)",
+          "0-0 (7.0%)",
           "3-1 (6.0%)",
-          "0-1 (5.6%)",
-          "1-2 (4.2%)",
+          "0-1 (5.7%)",
+          "1-2 (4.3%)",
           "2-2 (3.9%)"
         ],
-        "combined_top10": 79.1,
-        "over_2_5": 49.2,
-        "under_2_5": 50.8,
-        "over_1_5": 74.0,
-        "btts": 46.4,
+        "combined_top10": 79.2,
+        "over_2_5": 49.1,
+        "under_2_5": 50.9,
+        "over_1_5": 73.8,
+        "btts": 46.5,
         "xg": [
-          1.86,
+          1.84,
           0.81
         ]
       },
@@ -276,8 +276,8 @@
         "home_matchup": "Matchup equilibrado",
         "away_matchup": "Visitante: Equilibrado",
         "home_advantage": "MEDIA",
-        "home_multiplier": 0.6,
-        "away_multiplier": 0.56
+        "home_multiplier": 0.59,
+        "away_multiplier": 0.57
       },
       "value_betting": null
     },
@@ -295,24 +295,24 @@
           "2-2 (6.0%)",
           "3-1 (5.6%)",
           "0-0 (4.9%)",
-          "3-0 (4.4%)"
+          "3-0 (4.5%)"
         ],
-        "combined_top10": 70.3,
-        "over_2_5": 58.1,
-        "under_2_5": 41.9,
-        "over_1_5": 80.4,
-        "btts": 59.3,
+        "combined_top10": 70.4,
+        "over_2_5": 58.0,
+        "under_2_5": 42.0,
+        "over_1_5": 80.2,
+        "btts": 59.1,
         "xg": [
-          1.76,
-          1.26
+          1.77,
+          1.25
         ]
       },
       "matchup": {
         "home_matchup": "Ataque fraco vs Defesa forte",
         "away_matchup": "Visitante: Favoravel",
         "home_advantage": "BAIXA",
-        "home_multiplier": 0.52,
-        "away_multiplier": 0.65
+        "home_multiplier": 0.51,
+        "away_multiplier": 0.64
       },
       "value_betting": null
     },
@@ -323,23 +323,23 @@
         "top_10": [
           "1-1 (10.4%)",
           "2-1 (9.5%)",
-          "1-0 (7.9%)",
-          "2-0 (7.2%)",
-          "1-2 (6.8%)",
+          "1-0 (8.0%)",
+          "2-0 (7.4%)",
+          "1-2 (6.7%)",
           "2-2 (6.2%)",
           "3-1 (5.8%)",
           "0-1 (5.7%)",
-          "0-0 (4.4%)",
-          "3-0 (4.4%)"
+          "3-0 (4.5%)",
+          "0-0 (4.4%)"
         ],
-        "combined_top10": 68.3,
+        "combined_top10": 68.6,
         "over_2_5": 60.2,
         "under_2_5": 39.8,
-        "over_1_5": 81.6,
-        "btts": 61.0,
+        "over_1_5": 81.7,
+        "btts": 60.7,
         "xg": [
-          1.82,
-          1.31
+          1.84,
+          1.29
         ]
       },
       "matchup": {
@@ -347,7 +347,7 @@
         "away_matchup": "Visitante: Equilibrado",
         "home_advantage": "MEDIA",
         "home_multiplier": 0.6,
-        "away_multiplier": 0.41
+        "away_multiplier": 0.42
       },
       "value_betting": null
     },
@@ -357,24 +357,24 @@
       "forecast": {
         "top_10": [
           "1-1 (11.7%)",
-          "1-2 (8.5%)",
-          "0-1 (8.3%)",
-          "2-1 (8.2%)",
-          "1-0 (8.0%)",
-          "0-2 (6.0%)",
+          "1-2 (8.4%)",
+          "2-1 (8.3%)",
+          "0-1 (8.2%)",
+          "1-0 (8.1%)",
           "2-2 (6.0%)",
+          "0-2 (5.9%)",
           "0-0 (5.7%)",
           "2-0 (5.7%)",
           "1-3 (4.1%)"
         ],
-        "combined_top10": 72.2,
+        "combined_top10": 72.1,
         "over_2_5": 54.5,
         "under_2_5": 45.5,
-        "over_1_5": 77.9,
+        "over_1_5": 77.8,
         "btts": 57.8,
         "xg": [
-          1.41,
-          1.46
+          1.42,
+          1.45
         ]
       },
       "matchup": {
@@ -393,31 +393,31 @@
         "top_10": [
           "1-1 (11.0%)",
           "2-1 (9.7%)",
-          "1-0 (9.5%)",
+          "1-0 (9.6%)",
           "2-0 (8.4%)",
-          "1-2 (6.4%)",
           "0-1 (6.3%)",
+          "1-2 (6.3%)",
           "3-1 (5.7%)",
           "2-2 (5.6%)",
           "0-0 (5.4%)",
-          "3-0 (4.9%)"
+          "3-0 (5.0%)"
         ],
-        "combined_top10": 72.9,
-        "over_2_5": 55.8,
-        "under_2_5": 44.2,
-        "over_1_5": 78.8,
-        "btts": 56.8,
+        "combined_top10": 73.0,
+        "over_2_5": 55.7,
+        "under_2_5": 44.3,
+        "over_1_5": 78.7,
+        "btts": 56.5,
         "xg": [
-          1.75,
-          1.16
+          1.76,
+          1.15
         ]
       },
       "matchup": {
         "home_matchup": "Matchup equilibrado",
         "away_matchup": "Visitante: Equilibrado",
         "home_advantage": "MEDIA",
-        "home_multiplier": 0.64,
-        "away_multiplier": 0.44
+        "home_multiplier": 0.62,
+        "away_multiplier": 0.43
       },
       "value_betting": null
     },
@@ -428,31 +428,31 @@
         "top_10": [
           "1-1 (9.4%)",
           "2-1 (9.4%)",
-          "1-0 (6.8%)",
-          "2-0 (6.7%)",
-          "1-2 (6.6%)",
+          "1-0 (6.9%)",
+          "2-0 (6.9%)",
+          "1-2 (6.5%)",
           "2-2 (6.5%)",
-          "3-1 (6.2%)",
+          "3-1 (6.3%)",
           "0-1 (4.7%)",
-          "3-0 (4.5%)",
+          "3-0 (4.6%)",
           "3-2 (4.3%)"
         ],
-        "combined_top10": 65.1,
+        "combined_top10": 65.5,
         "over_2_5": 65.1,
         "under_2_5": 34.9,
-        "over_1_5": 84.5,
-        "btts": 64.4,
+        "over_1_5": 84.6,
+        "btts": 64.2,
         "xg": [
-          1.99,
-          1.39
+          2.0,
+          1.37
         ]
       },
       "matchup": {
         "home_matchup": "Ataque fraco vs Defesa forte",
         "away_matchup": "Visitante: Favoravel",
         "home_advantage": "BAIXA",
-        "home_multiplier": 0.57,
-        "away_multiplier": 0.48
+        "home_multiplier": 0.58,
+        "away_multiplier": 0.47
       },
       "value_betting": null
     },
@@ -462,24 +462,24 @@
       "forecast": {
         "top_10": [
           "1-1 (13.5%)",
-          "1-0 (12.8%)",
-          "0-1 (12.5%)",
+          "1-0 (12.9%)",
+          "0-1 (12.4%)",
           "0-0 (11.9%)",
           "2-1 (7.3%)",
-          "1-2 (7.1%)",
-          "2-0 (6.9%)",
-          "0-2 (6.6%)",
+          "1-2 (7.0%)",
+          "2-0 (7.0%)",
+          "0-2 (6.5%)",
           "2-2 (3.8%)",
           "3-1 (2.6%)"
         ],
-        "combined_top10": 85.0,
-        "over_2_5": 35.7,
-        "under_2_5": 64.3,
-        "over_1_5": 62.7,
-        "btts": 42.9,
+        "combined_top10": 84.9,
+        "over_2_5": 35.4,
+        "under_2_5": 64.6,
+        "over_1_5": 62.4,
+        "btts": 42.6,
         "xg": [
           1.08,
-          1.05
+          1.04
         ]
       },
       "matchup": {
@@ -487,7 +487,7 @@
         "away_matchup": "Visitante: Favoravel",
         "home_advantage": "BAIXA",
         "home_multiplier": 0.46,
-        "away_multiplier": 0.32
+        "away_multiplier": 0.34
       },
       "value_betting": null
     }

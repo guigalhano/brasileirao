@@ -1,86 +1,86 @@
 {
   "generated_note": "Dixon-Coles Poisson model fit on matches_2012_2026.csv, time-decayed, half-life 450.0 days. Regularizado em torno dos ratings calibrados por xG real (team_ratings_calibrado.json) quando disponivel.",
-  "home_advantage_log": 0.33954798831307065,
+  "home_advantage_log": 0.3380002300685527,
   "teams": {
     "Flamengo": {
-      "attack": 0.5593,
-      "defense": 0.4198
+      "attack": 0.5595,
+      "defense": 0.4031
     },
     "Palmeiras": {
-      "attack": 0.4324,
-      "defense": 0.4991
+      "attack": 0.4313,
+      "defense": 0.4985
     },
     "Cruzeiro": {
-      "attack": 0.2713,
-      "defense": 0.2368
+      "attack": 0.269,
+      "defense": 0.2554
     },
     "Atletico-PR": {
-      "attack": 0.2369,
-      "defense": 0.1016
+      "attack": 0.222,
+      "defense": 0.0806
     },
     "Botafogo": {
-      "attack": 0.2274,
-      "defense": 0.1205
+      "attack": 0.2206,
+      "defense": 0.1099
     },
     "Fluminense": {
-      "attack": 0.2229,
-      "defense": 0.2553
+      "attack": 0.208,
+      "defense": 0.256
     },
     "Bahia": {
-      "attack": 0.1968,
-      "defense": 0.0886
-    },
-    "Vasco": {
-      "attack": 0.1836,
-      "defense": -0.0329
+      "attack": 0.2055,
+      "defense": 0.0946
     },
     "Mirassol": {
-      "attack": 0.1748,
-      "defense": 0.1651
+      "attack": 0.1965,
+      "defense": 0.1826
+    },
+    "Vasco": {
+      "attack": 0.1938,
+      "defense": -0.0173
     },
     "Santos": {
-      "attack": 0.1695,
-      "defense": 0.044
-    },
-    "Atletico-MG": {
-      "attack": 0.1325,
-      "defense": 0.2111
-    },
-    "Bragantino": {
-      "attack": 0.1299,
-      "defense": 0.1092
-    },
-    "Internacional": {
-      "attack": 0.1229,
-      "defense": 0.0853
+      "attack": 0.1913,
+      "defense": 0.0354
     },
     "Gremio": {
-      "attack": 0.1219,
-      "defense": 0.076
+      "attack": 0.1222,
+      "defense": 0.0586
     },
     "Corinthians": {
-      "attack": 0.104,
-      "defense": 0.1692
+      "attack": 0.1203,
+      "defense": 0.1673
+    },
+    "Bragantino": {
+      "attack": 0.1167,
+      "defense": 0.1141
+    },
+    "Internacional": {
+      "attack": 0.1163,
+      "defense": 0.0964
+    },
+    "Atletico-MG": {
+      "attack": 0.1137,
+      "defense": 0.1992
     },
     "Sao Paulo": {
-      "attack": 0.0759,
-      "defense": 0.2012
+      "attack": 0.075,
+      "defense": 0.2008
     },
     "Remo": {
-      "attack": 0.0515,
-      "defense": -0.1833
+      "attack": 0.0502,
+      "defense": -0.1834
     },
     "Vitoria": {
-      "attack": 0.025,
-      "defense": -0.0063
+      "attack": 0.0345,
+      "defense": -0.0282
     },
     "Coritiba": {
-      "attack": -0.006,
-      "defense": -0.0835
+      "attack": 0.0167,
+      "defense": -0.0861
     },
     "Chapecoense": {
-      "attack": -0.1057,
-      "defense": -0.3198
+      "attack": -0.1064,
+      "defense": -0.3197
     }
   }
 }

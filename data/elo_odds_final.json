@@ -9,37 +9,37 @@
     "H"
   ],
   "logit_coef": [
-    -0.004143685358137799,
-    -0.0003174398484271686,
-    0.004461125206566267
+    -0.004133428646794913,
+    -0.0003346381878140797,
+    0.004468066834606326
   ],
   "logit_intercept": [
-    -0.0771052403398944,
-    -0.11212287411936357,
-    0.18922811445919466
+    -0.07636178660662114,
+    -0.11222326120370912,
+    0.18858504781037588
   ],
   "team_ratings": {
-    "Flamengo": 1266.44,
-    "Vasco": 1133.69,
+    "Flamengo": 1226.03,
     "Palmeiras": 1133.33,
-    "Cruzeiro": 1122.74,
-    "Fluminense": 1094.88,
-    "Corinthians": 1091.17,
-    "Santos": 1081.92,
-    "Bahia": 1067.41,
+    "Fluminense": 1120.14,
+    "Vasco": 1105.93,
+    "Cruzeiro": 1097.48,
+    "Corinthians": 1094.14,
+    "Santos": 1080.21,
     "Sao Paulo": 1064.76,
-    "Bragantino": 1062.83,
-    "Atletico-PR": 1062.3,
-    "Internacional": 1048.88,
-    "Botafogo": 1036.74,
-    "Atletico-MG": 1026.86,
-    "Mirassol": 1011.01,
-    "Gremio": 1007.88,
-    "Vitoria": 976.93,
-    "Coritiba": 949.15,
+    "Internacional": 1056.18,
+    "Bragantino": 1055.53,
+    "Atletico-MG": 1054.62,
+    "Bahia": 1054.56,
+    "Botafogo": 1049.6,
+    "Mirassol": 1037.02,
+    "Atletico-PR": 1036.29,
+    "Gremio": 1004.9,
+    "Coritiba": 989.55,
+    "Vitoria": 978.64,
     "Remo": 942.32,
     "Chapecoense": 928.85
   },
-  "n_jogos": 5682,
-  "ultimo_jogo": "2026-11-26"
+  "n_jogos": 5690,
+  "ultimo_jogo": "2026-11-29"
 }

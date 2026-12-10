@@ -16,11 +16,11 @@
           1.66
         ],
         [
-          "Fluminense",
+          "Santos",
           1.53
         ],
         [
-          "Santos",
+          "Fluminense",
           1.53
         ]
       ],
@@ -34,15 +34,15 @@
           1.1
         ],
         [
-          "Remo",
-          1.11
-        ],
-        [
           "Gremio",
           1.11
         ],
         [
-          "Vitoria",
+          "Remo",
+          1.11
+        ],
+        [
+          "Internacional",
           1.16
         ]
       ]
@@ -58,11 +58,11 @@
           0.87
         ],
         [
-          "Sao Paulo",
+          "Bragantino",
           1.13
         ],
         [
-          "Bragantino",
+          "Sao Paulo",
           1.13
         ],
         [
@@ -108,11 +108,11 @@
           37.0
         ],
         [
-          "Vitoria",
+          "Gremio",
           29.0
         ],
         [
-          "Gremio",
+          "Vitoria",
           29.0
         ]
       ],
